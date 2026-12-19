@@ -143,7 +143,7 @@ El orden previsto es:
 - El estudio usa solo datasets públicos de experimentos aleatorizados. No usa datos internos de ninguna empresa.
 - Los datos crudos no se suben a este repositorio. Cada persona los descarga de su fuente y acepta sus condiciones.
 - Ordenar clientes según cuánto cambia su conducta una campaña exige un grupo control y respetar la voluntad de quienes no desean ser contactados.
-- En la elaboración de los documentos y de estas plantillas de código, la autora utilizó un asistente de inteligencia artificial (Claude, Anthropic) como apoyo para organizar el contenido, redactar borradores, dar formato y realizar el cribado inicial de la revisión de literatura. La autora revisó y aprobó el contenido; las fuentes pendientes de verificación están marcadas en los documentos y serán contrastadas con el original antes de la versión final.
+- **Declaración de uso de inteligencia artificial.** En la elaboración de este trabajo se ha utilizado un asistente de inteligencia artificial generativa (Claude, de Anthropic) como apoyo para organizar el contenido, redactar borradores, dar formato a los documentos, estructurar el repositorio y realizar el cribado inicial de la revisión de literatura. Asimismo, se revisó y validó críticamente el contenido generado, y las decisiones de diseño de la investigación corresponden a la autora, quien asume la responsabilidad académica del trabajo. Las fuentes pendientes de verificación se encuentran señaladas en el texto y serán contrastadas con el documento original antes de la versión final. El uso de esta herramienta no constituye coautoría.
 
 ## Licencia
 
