@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Reglas propias del proyecto ---
+# Material privado o de terceros: no se sube
+fuentes/
+clases/
+papers_framework/
+papers_framework.zip
+borrador/
+taller_seminario/
+revision_sistematica_literatura/
+
+# Datasets crudos y procesados: se descargan de su fuente (ver data/README.md)
+data/*
+!data/README.md
+
+# Modelos entrenados y predicciones intermedias
+*.pkl
+*.joblib
+*.parquet
+*.csv.gz
+
+# Archivos temporales de Office
+~$*

@@ -1,0 +1,10 @@
+# Las versiones se fijarán cuando se ejecuten los experimentos.
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+econml
+scikit-uplift
+shap
+matplotlib
